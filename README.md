@@ -17,23 +17,27 @@ AI Event Planner web app powered by three collaborating Gemini agents (**Masterm
    ```
 
 2. **Configure your Gemini API key**
+
    Copy `.env.example` to `.env` and add your real key:
    ```bash
    cp .env.example .env
    ```
+
    Edit `.env`:
    ```env
    GEMINI_API_KEY=your_real_gemini_api_key
    ```
+
    *(Never commit `.env`. All Gemini calls run through `/api/plan` on the server so your key is never exposed in the browser.)*
 
 3. **Start the development server**
    ```bash
    npm run dev
    ```
+
    Open the local URL printed by Vite (e.g. `http://localhost:5173`). Vite serves both the React app and the `/api/plan` serverless function locally.
 
-4. **Run tests & production build**
+4. **Run tests and production build**
    ```bash
    npm test
    npm run build
