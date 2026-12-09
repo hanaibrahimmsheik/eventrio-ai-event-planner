@@ -122,7 +122,3 @@ Hana Sheik
 Built as a solo hackathon project, exploring multi-agent AI collaboration and practical event planning.
 
 ---
-
-<p align="center">
-  Made with 💙 and AI
-</p>
